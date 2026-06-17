@@ -1,0 +1,6 @@
+{
+  "name": "Classical Cipher Visualizer",
+  "description": "An interactive, elegant visualizer for historic classical ciphers (Caesar, Vigenère, Playfair, Rail Fence, Rot13) featuring real-time encryption/decryption, step-by-step interactive animations, history, search, and a beautiful dark-mode documentation design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
